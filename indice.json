@@ -134,12 +134,12 @@
       "id": "smd",
       "nome": "SMD (SOT-23 e SMA, com códigos de marcação)",
       "tipo": "componentes",
-      "versao": 34,
+      "versao": 35,
       "data": "2026-11-29",
-      "arquivo": "pacotes/smd-34.csv.gz",
-      "tamanho": 212553,
-      "sha256": "95f4c2b056a4897b7c1340442a7c90fe4f0d10c6d969a9cdb3328905b2fc86f5",
-      "componentes": 1034
+      "arquivo": "pacotes/smd-35.csv.gz",
+      "tamanho": 221993,
+      "sha256": "775c8980e3166dbb9d201fede44a92cb9a5494c6634bce06fc1d7c972ae6c4b0",
+      "componentes": 1076
     },
     {
       "id": "tiristor",
@@ -156,12 +156,12 @@
       "id": "situacao_comercial",
       "nome": "Situação comercial de todos os componentes",
       "tipo": "situacao_comercial",
-      "versao": 87,
+      "versao": 88,
       "data": "2026-11-29",
-      "arquivo": "pacotes/situacao_comercial-87.csv.gz",
-      "tamanho": 11246,
-      "sha256": "2ede5f15a48a49a1a752610488c6e2f3146d9bcc83b85ceb9a00bb2cc37f88a9",
-      "componentes": 2718
+      "arquivo": "pacotes/situacao_comercial-88.csv.gz",
+      "tamanho": 11382,
+      "sha256": "aa6c4991c701e633f816f329d5237d0d18f6f8d380c0e6d46ad8ba4dfec4bbbc",
+      "componentes": 2760
     }
   ]
 }
