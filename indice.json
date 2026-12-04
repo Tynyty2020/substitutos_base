@@ -17,11 +17,11 @@
       "id": "ci",
       "nome": "Circuitos integrados",
       "tipo": "componentes",
-      "versao": 51,
+      "versao": 52,
       "data": "2026-12-04",
-      "arquivo": "pacotes/ci-51.csv.gz",
-      "tamanho": 175430,
-      "sha256": "16ee656e4273a2abd53af8b26258d88f3a0ec26792c6e46c29a40fee10010a8d",
+      "arquivo": "pacotes/ci-52.csv.gz",
+      "tamanho": 175447,
+      "sha256": "eddf5bcccec18121dd29111cd54e4f7756ee2a574142817cc6818b740afe53d2",
       "componentes": 479
     },
     {
@@ -134,11 +134,11 @@
       "id": "smd",
       "nome": "SMD (SOT-23 e SMA, com códigos de marcação)",
       "tipo": "componentes",
-      "versao": 40,
+      "versao": 41,
       "data": "2026-12-04",
-      "arquivo": "pacotes/smd-40.csv.gz",
-      "tamanho": 244779,
-      "sha256": "f4892efba79a8c1015925b4f18af082c4d0256653a7cd1659133d149234bd1c3",
+      "arquivo": "pacotes/smd-41.csv.gz",
+      "tamanho": 244777,
+      "sha256": "cec6ac62750c2f560bf22ea9feba7a890bbbb27509b7eb013d24e7738ef292fc",
       "componentes": 1126
     },
     {
