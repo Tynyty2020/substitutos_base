@@ -28,12 +28,12 @@
       "id": "diodo",
       "nome": "Diodos",
       "tipo": "componentes",
-      "versao": 8,
-      "data": "2026-11-28",
-      "arquivo": "pacotes/diodo-8.csv.gz",
-      "tamanho": 36471,
-      "sha256": "8aed51e9d545f6779865d5863be014a8bfda738e47cead5cf3e0f487355df6e5",
-      "componentes": 301
+      "versao": 9,
+      "data": "2026-12-04",
+      "arquivo": "pacotes/diodo-9.csv.gz",
+      "tamanho": 37339,
+      "sha256": "35e1939b2cd3ad8910f66edaf16ae6a23329cd196309b4ab324bbb605576450c",
+      "componentes": 303
     },
     {
       "id": "mosfet",
@@ -134,12 +134,12 @@
       "id": "smd",
       "nome": "SMD (SOT-23 e SMA, com códigos de marcação)",
       "tipo": "componentes",
-      "versao": 39,
+      "versao": 40,
       "data": "2026-12-04",
-      "arquivo": "pacotes/smd-39.csv.gz",
-      "tamanho": 243776,
-      "sha256": "fe5c3255ecc63799b48bd6e8fd5d94d12f34bfc2ee6a457639d2d5b903e79c6d",
-      "componentes": 1124
+      "arquivo": "pacotes/smd-40.csv.gz",
+      "tamanho": 244779,
+      "sha256": "f4892efba79a8c1015925b4f18af082c4d0256653a7cd1659133d149234bd1c3",
+      "componentes": 1126
     },
     {
       "id": "tiristor",
@@ -156,12 +156,12 @@
       "id": "situacao_comercial",
       "nome": "Situação comercial de todos os componentes",
       "tipo": "situacao_comercial",
-      "versao": 92,
+      "versao": 93,
       "data": "2026-12-04",
-      "arquivo": "pacotes/situacao_comercial-92.csv.gz",
-      "tamanho": 11604,
-      "sha256": "a19bf93ed004cc6b62e8331e0ea40426aedd017d50cd1bdfefb29ddfb53112c3",
-      "componentes": 2818
+      "arquivo": "pacotes/situacao_comercial-93.csv.gz",
+      "tamanho": 11621,
+      "sha256": "2835ed315f90708f8382da0cfd851279ea882812fc575204e79c46b08031ea40",
+      "componentes": 2822
     }
   ]
 }
