@@ -17,12 +17,12 @@
       "id": "ci",
       "nome": "Circuitos integrados",
       "tipo": "componentes",
-      "versao": 53,
+      "versao": 54,
       "data": "2026-12-04",
-      "arquivo": "pacotes/ci-53.csv.gz",
-      "tamanho": 178135,
-      "sha256": "90168e4c6ae4d9c0e9bb2678415dc06643f7fa2ad1b1e63c178738241077204f",
-      "componentes": 488
+      "arquivo": "pacotes/ci-54.csv.gz",
+      "tamanho": 179336,
+      "sha256": "8f0608517dc99dce0817bab7127a1c435fb3cd765689643ec48e5ef97ea81fbb",
+      "componentes": 489
     },
     {
       "id": "diodo",
@@ -134,12 +134,12 @@
       "id": "smd",
       "nome": "SMD (SOT-23 e SMA, com códigos de marcação)",
       "tipo": "componentes",
-      "versao": 45,
+      "versao": 46,
       "data": "2026-12-04",
-      "arquivo": "pacotes/smd-45.csv.gz",
-      "tamanho": 267185,
-      "sha256": "1224498e60d8aa34ea5ebf62ce77b5bfa1b11ac6ec387bddbeda28d42257a193",
-      "componentes": 1176
+      "arquivo": "pacotes/smd-46.csv.gz",
+      "tamanho": 269913,
+      "sha256": "5911b1006049654638d7c8d406cd6fb26dabdd5cf290e3d6b2cc2cf9d0e2ad2f",
+      "componentes": 1183
     },
     {
       "id": "tiristor",
@@ -156,12 +156,12 @@
       "id": "situacao_comercial",
       "nome": "Situação comercial de todos os componentes",
       "tipo": "situacao_comercial",
-      "versao": 98,
+      "versao": 99,
       "data": "2026-12-04",
-      "arquivo": "pacotes/situacao_comercial-98.csv.gz",
-      "tamanho": 11940,
-      "sha256": "f6ed7c83b65c457ab384df7c517638f5d9ce613e664db1faea1369a658e9cb7d",
-      "componentes": 2926
+      "arquivo": "pacotes/situacao_comercial-99.csv.gz",
+      "tamanho": 11987,
+      "sha256": "d5920f532c5065c9277e3376812d73d11bcddbbe94068633a5e385eaba67943c",
+      "componentes": 2934
     }
   ]
 }
