@@ -6,23 +6,23 @@
       "id": "bjt",
       "nome": "Transistores BJT",
       "tipo": "componentes",
-      "versao": 28,
+      "versao": 29,
       "data": "2026-12-04",
-      "arquivo": "pacotes/bjt-28.csv.gz",
-      "tamanho": 74813,
-      "sha256": "94bf962bbd9472d81c59053aad6c1e5a4ed5e9fdce7da2d4aaff6930b67b6b00",
-      "componentes": 239
+      "arquivo": "pacotes/bjt-29.csv.gz",
+      "tamanho": 76445,
+      "sha256": "26df2aca97e1821b7accdbcc3234f0b289bf3601e612196d45fe071dc83ca714",
+      "componentes": 243
     },
     {
       "id": "ci",
       "nome": "Circuitos integrados",
       "tipo": "componentes",
-      "versao": 56,
+      "versao": 57,
       "data": "2026-12-04",
-      "arquivo": "pacotes/ci-56.csv.gz",
-      "tamanho": 184616,
-      "sha256": "e86ce7b01646591ff7b3ffd3b77dd63adc61cbae4791b3a837882d7191a5f4b0",
-      "componentes": 509
+      "arquivo": "pacotes/ci-57.csv.gz",
+      "tamanho": 187047,
+      "sha256": "9d0680d3856573448d2690c504e32eb349e50c6744f091a6e126d70c1b034e79",
+      "componentes": 524
     },
     {
       "id": "diodo",
@@ -50,12 +50,12 @@
       "id": "passivo",
       "nome": "Componentes passivos",
       "tipo": "componentes",
-      "versao": 18,
+      "versao": 19,
       "data": "2026-12-04",
-      "arquivo": "pacotes/passivo-18.csv.gz",
-      "tamanho": 97402,
-      "sha256": "e1e9a73fc180bab636b31603417253c3fddd0ae4de64f7c8fe294a0fa30240d6",
-      "componentes": 808,
+      "arquivo": "pacotes/passivo-19.csv.gz",
+      "tamanho": 100308,
+      "sha256": "e3119e784ae7c4287c90b4a62ae5282f60d9d083e73b768ea5442fe35ffbd647",
+      "componentes": 832,
       "removidos": [
         {
           "codigo": "RTO020FR5000",
@@ -134,34 +134,34 @@
       "id": "smd",
       "nome": "SMD (SOT-23 e SMA, com códigos de marcação)",
       "tipo": "componentes",
-      "versao": 47,
+      "versao": 48,
       "data": "2026-12-04",
-      "arquivo": "pacotes/smd-47.csv.gz",
-      "tamanho": 272936,
-      "sha256": "56a5402a2eecd02d282fd0df2be17aae01946802754d1664db039403f51ae698",
-      "componentes": 1202
+      "arquivo": "pacotes/smd-48.csv.gz",
+      "tamanho": 275186,
+      "sha256": "6ffbb0e35bd84a44033ac31e407b4bb51ccc62a96a6b4db38c87dceed3772cae",
+      "componentes": 1207
     },
     {
       "id": "tiristor",
       "nome": "TRIAC, SCR, IGBT e DIAC",
       "tipo": "componentes",
-      "versao": 7,
-      "data": "2026-11-25",
-      "arquivo": "pacotes/tiristor-7.csv.gz",
-      "tamanho": 23648,
-      "sha256": "14af42549e1f78c33629608baf62cf6dd762f9809cb441d19754696f0ea9c2c3",
-      "componentes": 76
+      "versao": 8,
+      "data": "2026-12-04",
+      "arquivo": "pacotes/tiristor-8.csv.gz",
+      "tamanho": 25022,
+      "sha256": "870e1594a3cf1f2fb06a9483f63c1ac74ca3c573b324fbc92623bd6830a1a8b7",
+      "componentes": 80
     },
     {
       "id": "situacao_comercial",
       "nome": "Situação comercial de todos os componentes",
       "tipo": "situacao_comercial",
-      "versao": 103,
+      "versao": 104,
       "data": "2026-12-04",
-      "arquivo": "pacotes/situacao_comercial-103.csv.gz",
-      "tamanho": 13210,
-      "sha256": "c409ba7ba191e1d287225655c3d52251ace3b6071c96429fe351b7a6a70e72cb",
-      "componentes": 3233
+      "arquivo": "pacotes/situacao_comercial-104.csv.gz",
+      "tamanho": 13434,
+      "sha256": "12ec9a52f95698e777f55646148b23f48ec0479b73b624bddc44cf7f90561ff5",
+      "componentes": 3285
     }
   ]
 }
