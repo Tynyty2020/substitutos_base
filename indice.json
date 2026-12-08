@@ -17,12 +17,12 @@
       "id": "ci",
       "nome": "Circuitos integrados",
       "tipo": "componentes",
-      "versao": 64,
+      "versao": 66,
       "data": "2026-12-08",
-      "arquivo": "pacotes/ci-64.csv.gz",
-      "tamanho": 241674,
-      "sha256": "655a02a2853ed073b1c914084743fc62c205acd552b18852ca2428e03d2a68f7",
-      "componentes": 714
+      "arquivo": "pacotes/ci-66.csv.gz",
+      "tamanho": 246446,
+      "sha256": "955f64d187ee438556abd3ace518ea5c7662aa5e353b2320016395f67eba8d27",
+      "componentes": 744
     },
     {
       "id": "diodo",
@@ -145,23 +145,23 @@
       "id": "tiristor",
       "nome": "TRIAC, SCR, IGBT e DIAC",
       "tipo": "componentes",
-      "versao": 9,
-      "data": "2026-12-07",
-      "arquivo": "pacotes/tiristor-9.csv.gz",
-      "tamanho": 28053,
-      "sha256": "f17f7629076b995443c5ccf62db57ee42737c473b407c7eae5f7f524e8686810",
-      "componentes": 101
+      "versao": 10,
+      "data": "2026-12-08",
+      "arquivo": "pacotes/tiristor-10.csv.gz",
+      "tamanho": 36703,
+      "sha256": "4b6fc90adbcc3d9135688e713f06e38009f16545add240c997ed429434662b15",
+      "componentes": 142
     },
     {
       "id": "situacao_comercial",
       "nome": "Situação comercial de todos os componentes",
       "tipo": "situacao_comercial",
-      "versao": 117,
+      "versao": 118,
       "data": "2026-12-08",
-      "arquivo": "pacotes/situacao_comercial-117.csv.gz",
-      "tamanho": 16266,
-      "sha256": "9a5fb039752a38637cce8121684755ce603edaba72e3b2cfe8f53b2497a5ec77",
-      "componentes": 3941
+      "arquivo": "pacotes/situacao_comercial-118.csv.gz",
+      "tamanho": 16501,
+      "sha256": "4e262268d566a57a9ddaedc85cfb7440bb3bc39b1b585ab0d5cbc7211bf23d86",
+      "componentes": 4012
     }
   ]
 }
