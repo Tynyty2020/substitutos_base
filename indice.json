@@ -39,12 +39,12 @@
       "id": "mosfet",
       "nome": "MOSFETs",
       "tipo": "componentes",
-      "versao": 11,
-      "data": "2026-12-04",
-      "arquivo": "pacotes/mosfet-11.csv.gz",
-      "tamanho": 17415,
-      "sha256": "4494735ec0bf3dcb3193e6aaa47cb63887a6b2f92a5f9f605aedccd7faf640f9",
-      "componentes": 52
+      "versao": 12,
+      "data": "2026-12-07",
+      "arquivo": "pacotes/mosfet-12.csv.gz",
+      "tamanho": 22783,
+      "sha256": "9e30934f6ed6cb7c706b31d17129ebb71b2f53c767dad6e750b948c288aa68ef",
+      "componentes": 70
     },
     {
       "id": "passivo",
@@ -134,34 +134,34 @@
       "id": "smd",
       "nome": "SMD (SOT-23 e SMA, com códigos de marcação)",
       "tipo": "componentes",
-      "versao": 49,
+      "versao": 50,
       "data": "2026-12-07",
-      "arquivo": "pacotes/smd-49.csv.gz",
-      "tamanho": 276118,
-      "sha256": "d98539e50a4c3bad7b272b6751c53a21bc28d316f03dc9d04cf7d65be67c2703",
-      "componentes": 1211
+      "arquivo": "pacotes/smd-50.csv.gz",
+      "tamanho": 283161,
+      "sha256": "31e2a91a3d454a59716874f1621070fa4c6e23d87b294c691fa6368810b770de",
+      "componentes": 1231
     },
     {
       "id": "tiristor",
       "nome": "TRIAC, SCR, IGBT e DIAC",
       "tipo": "componentes",
-      "versao": 8,
-      "data": "2026-12-04",
-      "arquivo": "pacotes/tiristor-8.csv.gz",
-      "tamanho": 25022,
-      "sha256": "870e1594a3cf1f2fb06a9483f63c1ac74ca3c573b324fbc92623bd6830a1a8b7",
-      "componentes": 80
+      "versao": 9,
+      "data": "2026-12-07",
+      "arquivo": "pacotes/tiristor-9.csv.gz",
+      "tamanho": 28053,
+      "sha256": "f17f7629076b995443c5ccf62db57ee42737c473b407c7eae5f7f524e8686810",
+      "componentes": 101
     },
     {
       "id": "situacao_comercial",
       "nome": "Situação comercial de todos os componentes",
       "tipo": "situacao_comercial",
-      "versao": 110,
+      "versao": 111,
       "data": "2026-12-07",
-      "arquivo": "pacotes/situacao_comercial-110.csv.gz",
-      "tamanho": 14608,
-      "sha256": "9fd9064d5d217efceeec56ad9258551da29520b0643a369113d95d92cf0abdba",
-      "componentes": 3497
+      "arquivo": "pacotes/situacao_comercial-111.csv.gz",
+      "tamanho": 14846,
+      "sha256": "958036fb89104a7ecca704aa0cd97d7846752410e90f7a9b2017e88f4bd51cfb",
+      "componentes": 3556
     }
   ]
 }
