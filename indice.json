@@ -39,12 +39,12 @@
       "id": "mosfet",
       "nome": "MOSFETs",
       "tipo": "componentes",
-      "versao": 12,
-      "data": "2026-12-07",
-      "arquivo": "pacotes/mosfet-12.csv.gz",
-      "tamanho": 22783,
-      "sha256": "9e30934f6ed6cb7c706b31d17129ebb71b2f53c767dad6e750b948c288aa68ef",
-      "componentes": 70
+      "versao": 13,
+      "data": "2026-12-08",
+      "arquivo": "pacotes/mosfet-13.csv.gz",
+      "tamanho": 52352,
+      "sha256": "512b8eb9a9884ed8d25842675ce4bccfcd9c10d7f93b9cb1d3398d16212b3c12",
+      "componentes": 193
     },
     {
       "id": "passivo",
@@ -156,12 +156,12 @@
       "id": "situacao_comercial",
       "nome": "Situação comercial de todos os componentes",
       "tipo": "situacao_comercial",
-      "versao": 114,
+      "versao": 115,
       "data": "2026-12-08",
-      "arquivo": "pacotes/situacao_comercial-114.csv.gz",
-      "tamanho": 15169,
-      "sha256": "bf279486598c1fef660a247cd125b1eba885a5cb47ec831223b092340216bd61",
-      "componentes": 3609
+      "arquivo": "pacotes/situacao_comercial-115.csv.gz",
+      "tamanho": 15583,
+      "sha256": "3b7a23556e3fc740dcd42b55275963b54617325596b5c8dba85d3176d94ceaff",
+      "componentes": 3732
     }
   ]
 }
