@@ -1,6 +1,6 @@
 {
   "formato": 1,
-  "gerado_em": "2026-12-10",
+  "gerado_em": "2026-12-11",
   "pacotes": [
     {
       "id": "bjt",
@@ -17,12 +17,12 @@
       "id": "ci",
       "nome": "Circuitos integrados",
       "tipo": "componentes",
-      "versao": 68,
-      "data": "2026-12-08",
-      "arquivo": "pacotes/ci-68.csv.gz",
-      "tamanho": 260371,
-      "sha256": "06dfdddb3085a5962fabbdd8b228769554afe5eff01172945e8d44fafa1a8b90",
-      "componentes": 876
+      "versao": 69,
+      "data": "2026-12-11",
+      "arquivo": "pacotes/ci-69.csv.gz",
+      "tamanho": 262128,
+      "sha256": "9b03bdda50a3453e71c4c007cbae206791ab3b95df52603dcb99b115262ca8c5",
+      "componentes": 880
     },
     {
       "id": "diodo",
@@ -156,12 +156,12 @@
       "id": "situacao_comercial",
       "nome": "Situação comercial de todos os componentes",
       "tipo": "situacao_comercial",
-      "versao": 143,
-      "data": "2026-12-10",
-      "arquivo": "pacotes/situacao_comercial-143.csv.gz",
-      "tamanho": 23470,
-      "sha256": "1c582637d1404ab33a466b6d179614542bb324e1ae2d6307f066520f9202deeb",
-      "componentes": 5955
+      "versao": 144,
+      "data": "2026-12-11",
+      "arquivo": "pacotes/situacao_comercial-144.csv.gz",
+      "tamanho": 23504,
+      "sha256": "36260ccb9dce10cb46cecd69ac7ff998e3d329743190b48e17ed3556311aa690",
+      "componentes": 5959
     }
   ]
 }
