@@ -6,12 +6,12 @@
       "id": "bjt",
       "nome": "Transistores BJT",
       "tipo": "componentes",
-      "versao": 44,
-      "data": "2026-12-10",
-      "arquivo": "pacotes/bjt-44.csv.gz",
-      "tamanho": 178280,
-      "sha256": "f3a7298dbbe3d5597e5e02b3cbcbcdc005a20f3307b7666d7722c9ef7106369e",
-      "componentes": 676
+      "versao": 46,
+      "data": "2026-12-11",
+      "arquivo": "pacotes/bjt-46.csv.gz",
+      "tamanho": 179077,
+      "sha256": "c4e6017f28f448883fc0551c72fe7d3132df2aaf3127a72b4b4a8ac985d093ea",
+      "componentes": 678
     },
     {
       "id": "ci",
@@ -134,12 +134,12 @@
       "id": "smd",
       "nome": "SMD (SOT-23 e SMA, com códigos de marcação)",
       "tipo": "componentes",
-      "versao": 58,
-      "data": "2026-12-10",
-      "arquivo": "pacotes/smd-58.csv.gz",
-      "tamanho": 336744,
-      "sha256": "4a4ace19c2e84cc44975aedb09fdb16c802e9af695f239295031d7405b1cfc7a",
-      "componentes": 1429
+      "versao": 60,
+      "data": "2026-12-11",
+      "arquivo": "pacotes/smd-60.csv.gz",
+      "tamanho": 337691,
+      "sha256": "8eb0bf7fbdd1fce56e2eb6148e6667dd6d4d0f60acaeddee06fd13668a688515",
+      "componentes": 1432
     },
     {
       "id": "tiristor",
@@ -156,12 +156,12 @@
       "id": "situacao_comercial",
       "nome": "Situação comercial de todos os componentes",
       "tipo": "situacao_comercial",
-      "versao": 144,
+      "versao": 145,
       "data": "2026-12-11",
-      "arquivo": "pacotes/situacao_comercial-144.csv.gz",
-      "tamanho": 23504,
-      "sha256": "36260ccb9dce10cb46cecd69ac7ff998e3d329743190b48e17ed3556311aa690",
-      "componentes": 5959
+      "arquivo": "pacotes/situacao_comercial-145.csv.gz",
+      "tamanho": 23557,
+      "sha256": "0392195d3eb36da4faa4c463fabf5f6a46d3f6ff2dc57b895f2672fbb9a6d3c1",
+      "componentes": 5964
     }
   ]
 }
