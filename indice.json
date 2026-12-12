@@ -6,12 +6,12 @@
       "id": "bjt",
       "nome": "Transistores BJT",
       "tipo": "componentes",
-      "versao": 48,
+      "versao": 49,
       "data": "2026-12-11",
-      "arquivo": "pacotes/bjt-48.csv.gz",
-      "tamanho": 456903,
-      "sha256": "51564fa0c87a2c3ec836673e5114295437e828621955c6aac274c61ddc354e02",
-      "componentes": 5565
+      "arquivo": "pacotes/bjt-49.csv.gz",
+      "tamanho": 457838,
+      "sha256": "da0414d5251cf11e525f60eed96861b9b2d0308bfe1682d0e81257e312c57aa7",
+      "componentes": 5566
     },
     {
       "id": "ci",
@@ -39,23 +39,23 @@
       "id": "mosfet",
       "nome": "MOSFETs",
       "tipo": "componentes",
-      "versao": 16,
-      "data": "2026-12-10",
-      "arquivo": "pacotes/mosfet-16.csv.gz",
-      "tamanho": 107236,
-      "sha256": "f5cf1de62682e8bfad12068e601120e4efcd554d246eadb2b5f153766c545b92",
-      "componentes": 406
+      "versao": 17,
+      "data": "2026-12-11",
+      "arquivo": "pacotes/mosfet-17.csv.gz",
+      "tamanho": 108352,
+      "sha256": "013f1255546c0b87b8b244126702c59e37d66fd32bb1a28a7742f3d275e4f42c",
+      "componentes": 407
     },
     {
       "id": "passivo",
       "nome": "Componentes passivos",
       "tipo": "componentes",
-      "versao": 28,
-      "data": "2026-12-10",
-      "arquivo": "pacotes/passivo-28.csv.gz",
-      "tamanho": 185866,
-      "sha256": "a2eeaba3ca5388e3dffa4a88d206f320a430dd0f0ee55e1958a901a89a6b6d79",
-      "componentes": 2075,
+      "versao": 29,
+      "data": "2026-12-11",
+      "arquivo": "pacotes/passivo-29.csv.gz",
+      "tamanho": 188107,
+      "sha256": "89c63ec7c7c8c868eb6930002a7212654545f0877e58ae57a029a7f62bd10731",
+      "componentes": 2083,
       "removidos": [
         {
           "codigo": "RTO020FR5000",
@@ -134,12 +134,12 @@
       "id": "smd",
       "nome": "SMD (SOT-23 e SMA, com códigos de marcação)",
       "tipo": "componentes",
-      "versao": 60,
+      "versao": 61,
       "data": "2026-12-11",
-      "arquivo": "pacotes/smd-60.csv.gz",
-      "tamanho": 337691,
-      "sha256": "8eb0bf7fbdd1fce56e2eb6148e6667dd6d4d0f60acaeddee06fd13668a688515",
-      "componentes": 1432
+      "arquivo": "pacotes/smd-61.csv.gz",
+      "tamanho": 349651,
+      "sha256": "6cfa79b533a5ba5a4cf511b97207aabb24d766ae5629a7aa2e6357f3eba6267b",
+      "componentes": 1498
     },
     {
       "id": "tiristor",
@@ -156,12 +156,12 @@
       "id": "situacao_comercial",
       "nome": "Situação comercial de todos os componentes",
       "tipo": "situacao_comercial",
-      "versao": 146,
+      "versao": 147,
       "data": "2026-12-11",
-      "arquivo": "pacotes/situacao_comercial-146.csv.gz",
-      "tamanho": 39030,
-      "sha256": "9c2d7266dc995512a150a053381e5a7d770461dc396f7007e1c2ad400aff38fc",
-      "componentes": 10851
+      "arquivo": "pacotes/situacao_comercial-147.csv.gz",
+      "tamanho": 39412,
+      "sha256": "3f298413b05becb2d604bcd84aa1f7c1b1a53e329c4a19621b62567bbfd91871",
+      "componentes": 10927
     }
   ]
 }
