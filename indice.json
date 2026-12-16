@@ -17,12 +17,12 @@
       "id": "ci",
       "nome": "Circuitos integrados",
       "tipo": "componentes",
-      "versao": 69,
-      "data": "2026-12-11",
-      "arquivo": "pacotes/ci-69.csv.gz",
-      "tamanho": 262128,
-      "sha256": "9b03bdda50a3453e71c4c007cbae206791ab3b95df52603dcb99b115262ca8c5",
-      "componentes": 880
+      "versao": 70,
+      "data": "2026-12-16",
+      "arquivo": "pacotes/ci-70.csv.gz",
+      "tamanho": 263720,
+      "sha256": "e0ee635af210ebdb3643d92c35176cc9ec8598e77b9194a6fb0b3ffc5bf99d89",
+      "componentes": 881
     },
     {
       "id": "diodo",
@@ -50,12 +50,12 @@
       "id": "passivo",
       "nome": "Componentes passivos",
       "tipo": "componentes",
-      "versao": 30,
+      "versao": 31,
       "data": "2026-12-16",
-      "arquivo": "pacotes/passivo-30.csv.gz",
-      "tamanho": 197389,
-      "sha256": "a41c4656c7d205f66f4009019011d1ff63e07d963018ccec2ccbd46a94bc3c23",
-      "componentes": 2183,
+      "arquivo": "pacotes/passivo-31.csv.gz",
+      "tamanho": 205251,
+      "sha256": "f49ec102a2c2303b99299bbb0ff537652849a7c40091f10332435e519af998ef",
+      "componentes": 2274,
       "removidos": [
         {
           "codigo": "RTO020FR5000",
@@ -134,12 +134,12 @@
       "id": "smd",
       "nome": "SMD (SOT-23 e SMA, com códigos de marcação)",
       "tipo": "componentes",
-      "versao": 62,
+      "versao": 63,
       "data": "2026-12-16",
-      "arquivo": "pacotes/smd-62.csv.gz",
-      "tamanho": 355284,
-      "sha256": "c2f2d72bd15ad94176ec52d3db9151fca35ffce2917b1245d9770d0becff1eb1",
-      "componentes": 1513
+      "arquivo": "pacotes/smd-63.csv.gz",
+      "tamanho": 357743,
+      "sha256": "d59b5d1ea2f6b598ae7bb3ed2202374051fb24f03d2a761474b9b0ee99c04d92",
+      "componentes": 1526
     },
     {
       "id": "tiristor",
@@ -156,12 +156,12 @@
       "id": "situacao_comercial",
       "nome": "Situação comercial de todos os componentes",
       "tipo": "situacao_comercial",
-      "versao": 149,
+      "versao": 150,
       "data": "2026-12-16",
-      "arquivo": "pacotes/situacao_comercial-149.csv.gz",
-      "tamanho": 40161,
-      "sha256": "b4de0e4b6db3fb1e5f58d8872c455cad3ddb247041ae29fd0c36b172a24da769",
-      "componentes": 11114
+      "arquivo": "pacotes/situacao_comercial-150.csv.gz",
+      "tamanho": 40555,
+      "sha256": "deb61f8684b53ef52407e68503947fb73bbaf5ab80c0080393ea8a0c66660524",
+      "componentes": 11219
     }
   ]
 }
