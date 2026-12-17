@@ -1,17 +1,17 @@
 {
   "formato": 1,
-  "gerado_em": "2026-12-16",
+  "gerado_em": "2026-12-17",
   "pacotes": [
     {
       "id": "bjt",
       "nome": "Transistores BJT",
       "tipo": "componentes",
-      "versao": 53,
-      "data": "2026-12-16",
-      "arquivo": "pacotes/bjt-53.csv.gz",
-      "tamanho": 480868,
-      "sha256": "72f32c2daf2be14fdc0c95876b4bc5cbcdfcbfa4fc125cb8a833fd2f85351590",
-      "componentes": 5634
+      "versao": 54,
+      "data": "2026-12-17",
+      "arquivo": "pacotes/bjt-54.csv.gz",
+      "tamanho": 481145,
+      "sha256": "59e8ae966be1d5e9d3bca6734c201c28bd8e354ef97910e37526d9e3eea0ab09",
+      "componentes": 5635
     },
     {
       "id": "ci",
@@ -50,12 +50,12 @@
       "id": "passivo",
       "nome": "Componentes passivos",
       "tipo": "componentes",
-      "versao": 33,
-      "data": "2026-12-16",
-      "arquivo": "pacotes/passivo-33.csv.gz",
-      "tamanho": 218114,
-      "sha256": "0f4224a026806b0c3f153a546f62f83eb261471c3690f2797e2baf4d01c61d1d",
-      "componentes": 2359,
+      "versao": 34,
+      "data": "2026-12-17",
+      "arquivo": "pacotes/passivo-34.csv.gz",
+      "tamanho": 218748,
+      "sha256": "8283ead81f8f92a03168e91b796389ada4cbd33956fa4a9cc92b5ce2ad131757",
+      "componentes": 2361,
       "removidos": [
         {
           "codigo": "RTO020FR5000",
@@ -134,12 +134,12 @@
       "id": "smd",
       "nome": "SMD (SOT-23 e SMA, com códigos de marcação)",
       "tipo": "componentes",
-      "versao": 65,
-      "data": "2026-12-16",
-      "arquivo": "pacotes/smd-65.csv.gz",
-      "tamanho": 366569,
-      "sha256": "0b7942b479bb9f6d36b48ec2d5b7577e44c71e690ca2d537c8f14a9da5b7588a",
-      "componentes": 1553
+      "versao": 66,
+      "data": "2026-12-17",
+      "arquivo": "pacotes/smd-66.csv.gz",
+      "tamanho": 367115,
+      "sha256": "4308fbab3d0f8f3850a1ff683670c14263fd0416f67ab688fa60cf9a24672a25",
+      "componentes": 1554
     },
     {
       "id": "tiristor",
@@ -156,12 +156,12 @@
       "id": "situacao_comercial",
       "nome": "Situação comercial de todos os componentes",
       "tipo": "situacao_comercial",
-      "versao": 152,
-      "data": "2026-12-16",
-      "arquivo": "pacotes/situacao_comercial-152.csv.gz",
-      "tamanho": 41115,
-      "sha256": "413a36569e8770810803486caeb0b3cfbb24aba05341ab4eb265bb35451598b9",
-      "componentes": 11361
+      "versao": 153,
+      "data": "2026-12-17",
+      "arquivo": "pacotes/situacao_comercial-153.csv.gz",
+      "tamanho": 41127,
+      "sha256": "84d4fab6d0ef8ff79d43553414b872947451a04c09012aafd132e3ddc8729051",
+      "componentes": 11365
     }
   ]
 }
