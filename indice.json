@@ -6,12 +6,12 @@
       "id": "bjt",
       "nome": "Transistores BJT",
       "tipo": "componentes",
-      "versao": 52,
+      "versao": 53,
       "data": "2026-12-16",
-      "arquivo": "pacotes/bjt-52.csv.gz",
-      "tamanho": 475941,
-      "sha256": "10c07c5dfc57f4b6808648eb9766c5dbb8e8066ca2c6f4a47c8b4ab490efa351",
-      "componentes": 5619
+      "arquivo": "pacotes/bjt-53.csv.gz",
+      "tamanho": 480868,
+      "sha256": "72f32c2daf2be14fdc0c95876b4bc5cbcdfcbfa4fc125cb8a833fd2f85351590",
+      "componentes": 5634
     },
     {
       "id": "ci",
@@ -50,12 +50,12 @@
       "id": "passivo",
       "nome": "Componentes passivos",
       "tipo": "componentes",
-      "versao": 32,
+      "versao": 33,
       "data": "2026-12-16",
-      "arquivo": "pacotes/passivo-32.csv.gz",
-      "tamanho": 213334,
-      "sha256": "166111e8a4e4597ff5d3dc6620ce1163593973f44d955d74583a22083ae112ac",
-      "componentes": 2332,
+      "arquivo": "pacotes/passivo-33.csv.gz",
+      "tamanho": 218114,
+      "sha256": "0f4224a026806b0c3f153a546f62f83eb261471c3690f2797e2baf4d01c61d1d",
+      "componentes": 2359,
       "removidos": [
         {
           "codigo": "RTO020FR5000",
@@ -134,12 +134,12 @@
       "id": "smd",
       "nome": "SMD (SOT-23 e SMA, com códigos de marcação)",
       "tipo": "componentes",
-      "versao": 64,
+      "versao": 65,
       "data": "2026-12-16",
-      "arquivo": "pacotes/smd-64.csv.gz",
-      "tamanho": 361611,
-      "sha256": "89bc278417da87db1e2d183751d1ac7d79e779ae95034807a8ed02fbd5480bbe",
-      "componentes": 1538
+      "arquivo": "pacotes/smd-65.csv.gz",
+      "tamanho": 366569,
+      "sha256": "0b7942b479bb9f6d36b48ec2d5b7577e44c71e690ca2d537c8f14a9da5b7588a",
+      "componentes": 1553
     },
     {
       "id": "tiristor",
@@ -156,12 +156,12 @@
       "id": "situacao_comercial",
       "nome": "Situação comercial de todos os componentes",
       "tipo": "situacao_comercial",
-      "versao": 151,
+      "versao": 152,
       "data": "2026-12-16",
-      "arquivo": "pacotes/situacao_comercial-151.csv.gz",
-      "tamanho": 40904,
-      "sha256": "dad80c442f5fbf78884b23f1de777831b433232541cb16beeafa7b2149b30a55",
-      "componentes": 11304
+      "arquivo": "pacotes/situacao_comercial-152.csv.gz",
+      "tamanho": 41115,
+      "sha256": "413a36569e8770810803486caeb0b3cfbb24aba05341ab4eb265bb35451598b9",
+      "componentes": 11361
     }
   ]
 }
