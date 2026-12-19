@@ -1,6 +1,6 @@
 {
   "formato": 1,
-  "gerado_em": "2026-12-17",
+  "gerado_em": "2026-12-19",
   "pacotes": [
     {
       "id": "bjt",
@@ -28,34 +28,34 @@
       "id": "diodo",
       "nome": "Diodos",
       "tipo": "componentes",
-      "versao": 9,
-      "data": "2026-12-04",
-      "arquivo": "pacotes/diodo-9.csv.gz",
-      "tamanho": 37339,
-      "sha256": "35e1939b2cd3ad8910f66edaf16ae6a23329cd196309b4ab324bbb605576450c",
-      "componentes": 303
+      "versao": 10,
+      "data": "2026-12-19",
+      "arquivo": "pacotes/diodo-10.csv.gz",
+      "tamanho": 38430,
+      "sha256": "ce9469cbf440e72dd52717ca1b861b420b2a0ac9fa1ca374d540eabf36d749f4",
+      "componentes": 310
     },
     {
       "id": "mosfet",
       "nome": "MOSFETs",
       "tipo": "componentes",
-      "versao": 19,
-      "data": "2026-12-16",
-      "arquivo": "pacotes/mosfet-19.csv.gz",
-      "tamanho": 119227,
-      "sha256": "cd275afebc1cee1d18e0a5e930b2ebf3c05dabd1f2d0640f2d1d2b8e5dc4ed1f",
-      "componentes": 441
+      "versao": 20,
+      "data": "2026-12-19",
+      "arquivo": "pacotes/mosfet-20.csv.gz",
+      "tamanho": 120972,
+      "sha256": "55f28fc9006a2d871781927fbed196e588a48a1e2dcda2158adb6aa09823eff9",
+      "componentes": 444
     },
     {
       "id": "passivo",
       "nome": "Componentes passivos",
       "tipo": "componentes",
-      "versao": 35,
-      "data": "2026-12-17",
-      "arquivo": "pacotes/passivo-35.csv.gz",
-      "tamanho": 257867,
-      "sha256": "b8589d7bd3399268fbd10ad27f8ca9b30f85409c744bfa6830013c2b0e9c62d2",
-      "componentes": 2748,
+      "versao": 36,
+      "data": "2026-12-19",
+      "arquivo": "pacotes/passivo-36.csv.gz",
+      "tamanho": 268127,
+      "sha256": "56ed85513c9e328808545387d336b176bb60f0163ee698776612e9013536bf54",
+      "componentes": 2829,
       "removidos": [
         {
           "codigo": "RTO020FR5000",
@@ -156,12 +156,12 @@
       "id": "situacao_comercial",
       "nome": "Situação comercial de todos os componentes",
       "tipo": "situacao_comercial",
-      "versao": 154,
-      "data": "2026-12-17",
-      "arquivo": "pacotes/situacao_comercial-154.csv.gz",
-      "tamanho": 42403,
-      "sha256": "16f802283fe5cca6f00902f6c0e7eec0d36d5f307f533705c08cfa1a4e020964",
-      "componentes": 11752
+      "versao": 155,
+      "data": "2026-12-19",
+      "arquivo": "pacotes/situacao_comercial-155.csv.gz",
+      "tamanho": 42773,
+      "sha256": "6c0e98416583ff385b8f814201a9d877f511dc6aacd05d6d24e6b6c8aec18c5f",
+      "componentes": 11843
     }
   ]
 }
