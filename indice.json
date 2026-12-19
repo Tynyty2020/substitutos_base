@@ -6,11 +6,11 @@
       "id": "bjt",
       "nome": "Transistores BJT",
       "tipo": "componentes",
-      "versao": 59,
+      "versao": 60,
       "data": "2026-12-19",
-      "arquivo": "pacotes/bjt-59.csv.gz",
-      "tamanho": 513424,
-      "sha256": "caeab1ddb149acb0beef0d46a82980eda7ebf2c908a94ff601e2096f7006cf87",
+      "arquivo": "pacotes/bjt-60.csv.gz",
+      "tamanho": 516603,
+      "sha256": "537638cc289ef833f5f1e98c4dbc3cdf76c2cd12d316db06629c7aa2078f65cb",
       "componentes": 5799
     },
     {
