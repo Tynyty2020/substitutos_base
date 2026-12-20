@@ -1,17 +1,17 @@
 {
   "formato": 1,
-  "gerado_em": "2026-12-19",
+  "gerado_em": "2026-12-20",
   "pacotes": [
     {
       "id": "bjt",
       "nome": "Transistores BJT",
       "tipo": "componentes",
-      "versao": 61,
-      "data": "2026-12-19",
-      "arquivo": "pacotes/bjt-61.csv.gz",
-      "tamanho": 523310,
-      "sha256": "52c2d0f0762516739dc8c6044d6493212768d6d1294e19d531e88191c050c51c",
-      "componentes": 5834
+      "versao": 62,
+      "data": "2026-12-20",
+      "arquivo": "pacotes/bjt-62.csv.gz",
+      "tamanho": 528693,
+      "sha256": "bb905b9e103b14eaeff8c63cb5639492fc96ebe5321c3a2b42f9d51818127fa1",
+      "componentes": 5869
     },
     {
       "id": "ci",
@@ -156,12 +156,12 @@
       "id": "situacao_comercial",
       "nome": "Situação comercial de todos os componentes",
       "tipo": "situacao_comercial",
-      "versao": 163,
-      "data": "2026-12-19",
-      "arquivo": "pacotes/situacao_comercial-163.csv.gz",
-      "tamanho": 44020,
-      "sha256": "5836946dd4a665201d4e2dd04ca2e94f4d05404c0c2a03f418658a7c4b07b767",
-      "componentes": 12111
+      "versao": 164,
+      "data": "2026-12-20",
+      "arquivo": "pacotes/situacao_comercial-164.csv.gz",
+      "tamanho": 44121,
+      "sha256": "d28e066812c83b9ce53d552fee853d9bbd1c5cd135a5b293ca21d243eddad6e9",
+      "componentes": 12146
     }
   ]
 }
