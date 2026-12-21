@@ -6,22 +6,22 @@
       "id": "bjt",
       "nome": "Transistores BJT",
       "tipo": "componentes",
-      "versao": 66,
+      "versao": 67,
       "data": "2026-12-21",
-      "arquivo": "pacotes/bjt-66.csv.gz",
-      "tamanho": 554715,
-      "sha256": "9cf6d67fa68fcc7040adf905c1d708967945b89833eeadc39fefaf8059bdb54a",
-      "componentes": 6021
+      "arquivo": "pacotes/bjt-67.csv.gz",
+      "tamanho": 563886,
+      "sha256": "6899c41fd6bab964f27e5a04989dff3ebda74baf096a88c7b96ee1bc610a0f6f",
+      "componentes": 6047
     },
     {
       "id": "ci",
       "nome": "Circuitos integrados",
       "tipo": "componentes",
-      "versao": 72,
-      "data": "2026-12-19",
-      "arquivo": "pacotes/ci-72.csv.gz",
-      "tamanho": 281911,
-      "sha256": "bec146afd8748a10d43b1d066c3273e00dfd3ebf2963bfeca5df6eb8c56786a7",
+      "versao": 73,
+      "data": "2026-12-21",
+      "arquivo": "pacotes/ci-73.csv.gz",
+      "tamanho": 282196,
+      "sha256": "9b75cce6ab04385bea07578e436d1e88b5ec30489f96c9e813b734ec494363df",
       "componentes": 940
     },
     {
@@ -134,12 +134,12 @@
       "id": "smd",
       "nome": "SMD (SOT-23 e SMA, com códigos de marcação)",
       "tipo": "componentes",
-      "versao": 67,
+      "versao": 68,
       "data": "2026-12-21",
-      "arquivo": "pacotes/smd-67.csv.gz",
-      "tamanho": 369650,
-      "sha256": "7946c57d0a8092affe7ff817e4323fdc828df5116b3a941d4ceb5e8a9edcab57",
-      "componentes": 1568
+      "arquivo": "pacotes/smd-68.csv.gz",
+      "tamanho": 370473,
+      "sha256": "5c54488f69ce2b7cc03c67e3806f7f504dc1009c026d464d285a5117c086fe58",
+      "componentes": 1570
     },
     {
       "id": "tiristor",
@@ -156,12 +156,12 @@
       "id": "situacao_comercial",
       "nome": "Situação comercial de todos os componentes",
       "tipo": "situacao_comercial",
-      "versao": 168,
+      "versao": 169,
       "data": "2026-12-21",
-      "arquivo": "pacotes/situacao_comercial-168.csv.gz",
-      "tamanho": 44582,
-      "sha256": "bdbfbbdce9479389d1321a686747e3240b3a82f5ace94016956add07070242a1",
-      "componentes": 12312
+      "arquivo": "pacotes/situacao_comercial-169.csv.gz",
+      "tamanho": 44717,
+      "sha256": "f1212f83904ee46f6e20e38ecb509ec20b0fa0692d34ee4900b34f8b4e0f2085",
+      "componentes": 12340
     }
   ]
 }
