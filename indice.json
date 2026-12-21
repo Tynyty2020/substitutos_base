@@ -39,12 +39,12 @@
       "id": "mosfet",
       "nome": "MOSFETs",
       "tipo": "componentes",
-      "versao": 26,
+      "versao": 27,
       "data": "2026-12-21",
-      "arquivo": "pacotes/mosfet-26.csv.gz",
-      "tamanho": 131874,
-      "sha256": "88409a7fa49ad05dc30e3de6b5636e78059cedf247eaa683bb59109ca75a79f4",
-      "componentes": 465
+      "arquivo": "pacotes/mosfet-27.csv.gz",
+      "tamanho": 134417,
+      "sha256": "4fc3334bebc25be8eef21c15575b7b04ea570420c300f9d079e4f8c877fca97c",
+      "componentes": 469
     },
     {
       "id": "passivo",
@@ -134,12 +134,12 @@
       "id": "smd",
       "nome": "SMD (SOT-23 e SMA, com códigos de marcação)",
       "tipo": "componentes",
-      "versao": 72,
+      "versao": 73,
       "data": "2026-12-21",
-      "arquivo": "pacotes/smd-72.csv.gz",
-      "tamanho": 377785,
-      "sha256": "7fb5bcdfb3d5c9131045acc8d3bd6b07f526109b0981c41cd550154bf3f02818",
-      "componentes": 1586
+      "arquivo": "pacotes/smd-73.csv.gz",
+      "tamanho": 384739,
+      "sha256": "63dadbfe59f0f2c900d3d7752c7b0b15dbe79dc879a138ef19dfed7bdd4bc06f",
+      "componentes": 1595
     },
     {
       "id": "tiristor",
@@ -156,12 +156,12 @@
       "id": "situacao_comercial",
       "nome": "Situação comercial de todos os componentes",
       "tipo": "situacao_comercial",
-      "versao": 179,
+      "versao": 180,
       "data": "2026-12-21",
-      "arquivo": "pacotes/situacao_comercial-179.csv.gz",
-      "tamanho": 45498,
-      "sha256": "caa91a19587f499821bc4992d1e1ce12670e4728086ad3ade2a1e3d15541e6bc",
-      "componentes": 12474
+      "arquivo": "pacotes/situacao_comercial-180.csv.gz",
+      "tamanho": 45579,
+      "sha256": "157b1c6cf794ddc25340cabbdfb414fdf0708371a2e4b88be825d55761fe5edc",
+      "componentes": 12487
     }
   ]
 }
