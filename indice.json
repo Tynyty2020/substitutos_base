@@ -50,12 +50,12 @@
       "id": "passivo",
       "nome": "Componentes passivos",
       "tipo": "componentes",
-      "versao": 38,
+      "versao": 39,
       "data": "2026-12-21",
-      "arquivo": "pacotes/passivo-38.csv.gz",
-      "tamanho": 270097,
-      "sha256": "1976b093a86f68819f555774e44eae65349ac43abc98536334a51edddd71825f",
-      "componentes": 2833,
+      "arquivo": "pacotes/passivo-39.csv.gz",
+      "tamanho": 272226,
+      "sha256": "7e7acbc7f3d6cafc0f8f4ebfe1e8928e4c34e6293901b35572f66a430820bfa4",
+      "componentes": 2837,
       "removidos": [
         {
           "codigo": "RTO020FR5000",
@@ -156,12 +156,12 @@
       "id": "situacao_comercial",
       "nome": "Situação comercial de todos os componentes",
       "tipo": "situacao_comercial",
-      "versao": 173,
+      "versao": 174,
       "data": "2026-12-21",
-      "arquivo": "pacotes/situacao_comercial-173.csv.gz",
-      "tamanho": 44941,
-      "sha256": "42333341997e6f931e70b0e74285c4efae045d6abc055030bab6ff6330741811",
-      "componentes": 12383
+      "arquivo": "pacotes/situacao_comercial-174.csv.gz",
+      "tamanho": 44984,
+      "sha256": "18e5abc4150f709424b3b084418dd9b0b78c476be18014addd02aaba9bfcfc44",
+      "componentes": 12387
     }
   ]
 }
