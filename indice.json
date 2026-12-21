@@ -17,12 +17,12 @@
       "id": "ci",
       "nome": "Circuitos integrados",
       "tipo": "componentes",
-      "versao": 79,
+      "versao": 81,
       "data": "2026-12-21",
-      "arquivo": "pacotes/ci-79.csv.gz",
-      "tamanho": 294423,
-      "sha256": "12e41528edf0d8d0a4f86bcfaf788e7b17e49789840d9cc8da9c8ee6644fab54",
-      "componentes": 978
+      "arquivo": "pacotes/ci-81.csv.gz",
+      "tamanho": 297723,
+      "sha256": "856486eeccfd1a05eb84708dd579387d439a6230ee68eb5f71093b80154a3719",
+      "componentes": 987
     },
     {
       "id": "diodo",
@@ -39,23 +39,23 @@
       "id": "mosfet",
       "nome": "MOSFETs",
       "tipo": "componentes",
-      "versao": 25,
+      "versao": 26,
       "data": "2026-12-21",
-      "arquivo": "pacotes/mosfet-25.csv.gz",
-      "tamanho": 131867,
-      "sha256": "d9e8b6f90842a8bbc5ef74d363b00eb6412d34bd2c78d246e2babae3a38b8b91",
+      "arquivo": "pacotes/mosfet-26.csv.gz",
+      "tamanho": 131874,
+      "sha256": "88409a7fa49ad05dc30e3de6b5636e78059cedf247eaa683bb59109ca75a79f4",
       "componentes": 465
     },
     {
       "id": "passivo",
       "nome": "Componentes passivos",
       "tipo": "componentes",
-      "versao": 39,
+      "versao": 40,
       "data": "2026-12-21",
-      "arquivo": "pacotes/passivo-39.csv.gz",
-      "tamanho": 272226,
-      "sha256": "7e7acbc7f3d6cafc0f8f4ebfe1e8928e4c34e6293901b35572f66a430820bfa4",
-      "componentes": 2837,
+      "arquivo": "pacotes/passivo-40.csv.gz",
+      "tamanho": 272899,
+      "sha256": "2f54156b270ec53adb09eefe9d9e42d45470c11e08c628674453b3f8fc4fee78",
+      "componentes": 2839,
       "removidos": [
         {
           "codigo": "RTO020FR5000",
@@ -156,12 +156,12 @@
       "id": "situacao_comercial",
       "nome": "Situação comercial de todos os componentes",
       "tipo": "situacao_comercial",
-      "versao": 178,
+      "versao": 179,
       "data": "2026-12-21",
-      "arquivo": "pacotes/situacao_comercial-178.csv.gz",
-      "tamanho": 45424,
-      "sha256": "dbae024247967fb861e2921007208be7d6746d1a28efe176c412ef57a387ad2d",
-      "componentes": 12463
+      "arquivo": "pacotes/situacao_comercial-179.csv.gz",
+      "tamanho": 45498,
+      "sha256": "caa91a19587f499821bc4992d1e1ce12670e4728086ad3ade2a1e3d15541e6bc",
+      "componentes": 12474
     }
   ]
 }
