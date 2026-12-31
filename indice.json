@@ -145,23 +145,23 @@
       "id": "tiristor",
       "nome": "TRIAC, SCR, IGBT e DIAC",
       "tipo": "componentes",
-      "versao": 16,
+      "versao": 17,
       "data": "2026-12-31",
-      "arquivo": "pacotes/tiristor-16.csv.gz",
-      "tamanho": 87273,
-      "sha256": "3367a89a6fe5a36da7986ddeaed3890cb4e7247921f8bc84e144abeecdd8d427",
-      "componentes": 313
+      "arquivo": "pacotes/tiristor-17.csv.gz",
+      "tamanho": 106142,
+      "sha256": "12f4b690d418981ce78d0c3ba47540de3d4ef7385e3554491b49e7bb6f7aa7cf",
+      "componentes": 374
     },
     {
       "id": "situacao_comercial",
       "nome": "Situação comercial de todos os componentes",
       "tipo": "situacao_comercial",
-      "versao": 184,
+      "versao": 185,
       "data": "2026-12-31",
-      "arquivo": "pacotes/situacao_comercial-184.csv.gz",
-      "tamanho": 46243,
-      "sha256": "3084be48c2eb6a787b161c9c996c9df2b2f8605a9afcbdfcc4251c7cb8e366c7",
-      "componentes": 12678
+      "arquivo": "pacotes/situacao_comercial-185.csv.gz",
+      "tamanho": 46446,
+      "sha256": "82881de6846cff9128c7588cd517ec922e567e5153897337bf393078a3193bac",
+      "componentes": 12739
     }
   ]
 }
