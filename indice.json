@@ -123,12 +123,12 @@
       "id": "rele",
       "nome": "Relés",
       "tipo": "componentes",
-      "versao": 3,
-      "data": "2026-12-21",
-      "arquivo": "pacotes/rele-3.csv.gz",
-      "tamanho": 10790,
-      "sha256": "96553cadfdac7aff7c92a6f58a81faf4e43da1c4f03fde45913060c40170bb6a",
-      "componentes": 45
+      "versao": 4,
+      "data": "2027-01-01",
+      "arquivo": "pacotes/rele-4.csv.gz",
+      "tamanho": 98579,
+      "sha256": "ec77e438d040abd19a0403dc324bdb9a598db52dc6dccfcf688c20d3bc8d0edc",
+      "componentes": 196
     },
     {
       "id": "smd",
@@ -156,12 +156,12 @@
       "id": "situacao_comercial",
       "nome": "Situação comercial de todos os componentes",
       "tipo": "situacao_comercial",
-      "versao": 193,
+      "versao": 194,
       "data": "2027-01-01",
-      "arquivo": "pacotes/situacao_comercial-193.csv.gz",
-      "tamanho": 47766,
-      "sha256": "31eb29f1b951e868cb39ca05a82061a8f1a0d443f7934f33f4dc64885d9f3914",
-      "componentes": 13112
+      "arquivo": "pacotes/situacao_comercial-194.csv.gz",
+      "tamanho": 48334,
+      "sha256": "bfdfb2072b9d3a031a3663ca79accba1d3b7bbe966a58dfd1b3047890079badb",
+      "componentes": 13263
     }
   ]
 }
