@@ -6,12 +6,12 @@
       "id": "bjt",
       "nome": "Transistores BJT",
       "tipo": "componentes",
-      "versao": 76,
+      "versao": 77,
       "data": "2027-01-01",
-      "arquivo": "pacotes/bjt-76.csv.gz",
-      "tamanho": 592055,
-      "sha256": "426f2bb467ca04074d925c18b3ebd5d1da891ca7462c2d256c6e3981c6c9db02",
-      "componentes": 6124
+      "arquivo": "pacotes/bjt-77.csv.gz",
+      "tamanho": 596697,
+      "sha256": "e22484228e3c9f17c0c85f015e43e8cebc1274abb1469eaf47c053cda8b7ffd7",
+      "componentes": 6142
     },
     {
       "id": "ci",
@@ -156,12 +156,12 @@
       "id": "situacao_comercial",
       "nome": "Situação comercial de todos os componentes",
       "tipo": "situacao_comercial",
-      "versao": 199,
+      "versao": 200,
       "data": "2027-01-01",
-      "arquivo": "pacotes/situacao_comercial-199.csv.gz",
-      "tamanho": 49201,
-      "sha256": "d208799b51591718478cc7afd5cd706f4ec330cbb91c55bc1d8723a8545d8e6d",
-      "componentes": 13567
+      "arquivo": "pacotes/situacao_comercial-200.csv.gz",
+      "tamanho": 49307,
+      "sha256": "e4d88ddba72e457f9d73571d45d174395ae5bfa1a4fe070f81af27c24f3a4478",
+      "componentes": 13585
     }
   ]
 }
