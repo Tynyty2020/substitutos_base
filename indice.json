@@ -17,11 +17,11 @@
       "id": "ci",
       "nome": "Circuitos integrados",
       "tipo": "componentes",
-      "versao": 85,
+      "versao": 87,
       "data": "2027-01-01",
-      "arquivo": "pacotes/ci-85.csv.gz",
-      "tamanho": 304538,
-      "sha256": "89ff8597bea3a8546679ce80f3136a8463a8754b3cc0cd8336416120b9a0e6b0",
+      "arquivo": "pacotes/ci-87.csv.gz",
+      "tamanho": 304646,
+      "sha256": "0617f4dc14874ed5b07b79f65026305c42d1d585f7daee7ace19c7c0b7727a8d",
       "componentes": 1040
     },
     {
