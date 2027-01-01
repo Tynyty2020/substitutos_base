@@ -28,11 +28,11 @@
       "id": "diodo",
       "nome": "Diodos",
       "tipo": "componentes",
-      "versao": 15,
+      "versao": 16,
       "data": "2027-01-01",
-      "arquivo": "pacotes/diodo-15.csv.gz",
-      "tamanho": 73133,
-      "sha256": "b8796e9b02845ebad1928ad322969e2f1711bcd3e6ef8d3ed95f3373f3ccb24b",
+      "arquivo": "pacotes/diodo-16.csv.gz",
+      "tamanho": 73223,
+      "sha256": "816715157a38509cfb506a62172fc1a93259a3966b0c9a040ebe4073a77e69f7",
       "componentes": 553
     },
     {
