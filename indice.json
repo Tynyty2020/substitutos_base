@@ -39,11 +39,11 @@
       "id": "mosfet",
       "nome": "MOSFETs",
       "tipo": "componentes",
-      "versao": 29,
+      "versao": 30,
       "data": "2027-01-01",
-      "arquivo": "pacotes/mosfet-29.csv.gz",
-      "tamanho": 135769,
-      "sha256": "3009f933d861f23f890ed77863387c5e61b54e3d11d8eb2654354721df055672",
+      "arquivo": "pacotes/mosfet-30.csv.gz",
+      "tamanho": 136175,
+      "sha256": "efb2c2c1cee0f7cc2da5163bf516dd4c81e2036ec4b4a34c45fa8ac48430b9e9",
       "componentes": 472
     },
     {
@@ -134,11 +134,11 @@
       "id": "smd",
       "nome": "SMD (SOT-23 e SMA, com códigos de marcação)",
       "tipo": "componentes",
-      "versao": 73,
-      "data": "2026-12-21",
-      "arquivo": "pacotes/smd-73.csv.gz",
-      "tamanho": 384739,
-      "sha256": "63dadbfe59f0f2c900d3d7752c7b0b15dbe79dc879a138ef19dfed7bdd4bc06f",
+      "versao": 74,
+      "data": "2027-01-01",
+      "arquivo": "pacotes/smd-74.csv.gz",
+      "tamanho": 385266,
+      "sha256": "f724d5d941f3a199ebf4d918d6574958de8b26e252343eb0168eed026d202d1b",
       "componentes": 1595
     },
     {
