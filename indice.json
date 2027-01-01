@@ -6,22 +6,22 @@
       "id": "bjt",
       "nome": "Transistores BJT",
       "tipo": "componentes",
-      "versao": 71,
+      "versao": 72,
       "data": "2026-12-31",
-      "arquivo": "pacotes/bjt-71.csv.gz",
-      "tamanho": 565869,
-      "sha256": "05498b1541ce5ef3d8d0379aca75b26a4c06c97165eb17befb0e3bb312b536f8",
+      "arquivo": "pacotes/bjt-72.csv.gz",
+      "tamanho": 566103,
+      "sha256": "cc61c436119aae5ae827cf5e2c8942ebdc51312d186b770ac18a1cbc2e12d22f",
       "componentes": 6060
     },
     {
       "id": "ci",
       "nome": "Circuitos integrados",
       "tipo": "componentes",
-      "versao": 82,
-      "data": "2026-12-21",
-      "arquivo": "pacotes/ci-82.csv.gz",
-      "tamanho": 303388,
-      "sha256": "aca47586bafd7cd4f2b400c8a85927b66270c77b3380481a20d885c3a526364c",
+      "versao": 83,
+      "data": "2026-12-31",
+      "arquivo": "pacotes/ci-83.csv.gz",
+      "tamanho": 303680,
+      "sha256": "e3b12ad59b3903f2edf702da2f9ec52176e4279a4504c33a55491028ab2370a5",
       "componentes": 1040
     },
     {
@@ -50,12 +50,12 @@
       "id": "passivo",
       "nome": "Componentes passivos",
       "tipo": "componentes",
-      "versao": 41,
+      "versao": 43,
       "data": "2026-12-31",
-      "arquivo": "pacotes/passivo-41.csv.gz",
-      "tamanho": 283187,
-      "sha256": "6ba94c8ff7728b77989d54d3f153175377b5d8f5b3306c3ec12bdb2469bf09b3",
-      "componentes": 3002,
+      "arquivo": "pacotes/passivo-43.csv.gz",
+      "tamanho": 290998,
+      "sha256": "da73a63e40e936f9cf62ac92460defe61b3198ff19a4710df79f90f10b452ba4",
+      "componentes": 3005,
       "removidos": [
         {
           "codigo": "RTO020FR5000",
@@ -145,23 +145,23 @@
       "id": "tiristor",
       "nome": "TRIAC, SCR, IGBT e DIAC",
       "tipo": "componentes",
-      "versao": 22,
+      "versao": 23,
       "data": "2026-12-31",
-      "arquivo": "pacotes/tiristor-22.csv.gz",
-      "tamanho": 155712,
-      "sha256": "1263439cbe772b86cc811b5552beea545ae422e570a50736d7895c02b18156cd",
+      "arquivo": "pacotes/tiristor-23.csv.gz",
+      "tamanho": 170092,
+      "sha256": "1991d68ee176b1df0e9b79e96c152fb44c675336635a6e62c87ea39554ca100e",
       "componentes": 575
     },
     {
       "id": "situacao_comercial",
       "nome": "Situação comercial de todos os componentes",
       "tipo": "situacao_comercial",
-      "versao": 191,
+      "versao": 192,
       "data": "2026-12-31",
-      "arquivo": "pacotes/situacao_comercial-191.csv.gz",
-      "tamanho": 47750,
-      "sha256": "af409bae7c6c6967df374e94dc0015ac9ae66e5d88693fada5fb552e64cb611b",
-      "componentes": 13108
+      "arquivo": "pacotes/situacao_comercial-192.csv.gz",
+      "tamanho": 47763,
+      "sha256": "e448cbe224acf09aaf10cb70deba5c1bc2e3a5714696f84bd16f995de654676b",
+      "componentes": 13111
     }
   ]
 }
