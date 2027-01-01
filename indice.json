@@ -28,12 +28,12 @@
       "id": "diodo",
       "nome": "Diodos",
       "tipo": "componentes",
-      "versao": 13,
-      "data": "2026-12-31",
-      "arquivo": "pacotes/diodo-13.csv.gz",
-      "tamanho": 41933,
-      "sha256": "89133e9a5257306a3e023b25ee5dde13bb21e4d73c8c63fbf01998a16ff26832",
-      "componentes": 319
+      "versao": 14,
+      "data": "2027-01-01",
+      "arquivo": "pacotes/diodo-14.csv.gz",
+      "tamanho": 54242,
+      "sha256": "32c86518065298a6110bd8b1889732075d487d8a4b8aae5261ca7782f9aea904",
+      "componentes": 409
     },
     {
       "id": "mosfet",
@@ -156,12 +156,12 @@
       "id": "situacao_comercial",
       "nome": "Situação comercial de todos os componentes",
       "tipo": "situacao_comercial",
-      "versao": 194,
+      "versao": 195,
       "data": "2027-01-01",
-      "arquivo": "pacotes/situacao_comercial-194.csv.gz",
-      "tamanho": 48334,
-      "sha256": "bfdfb2072b9d3a031a3663ca79accba1d3b7bbe966a58dfd1b3047890079badb",
-      "componentes": 13263
+      "arquivo": "pacotes/situacao_comercial-195.csv.gz",
+      "tamanho": 48548,
+      "sha256": "ea4b39e37645fbf318e66bef13d00519e30eb21365f0f120ebf3eee6abe00d6d",
+      "componentes": 13353
     }
   ]
 }
