@@ -17,11 +17,11 @@
       "id": "ci",
       "nome": "Circuitos integrados",
       "tipo": "componentes",
-      "versao": 84,
+      "versao": 85,
       "data": "2027-01-01",
-      "arquivo": "pacotes/ci-84.csv.gz",
-      "tamanho": 300733,
-      "sha256": "aba32013bac5c72dc12b51fbc94e6d54ab592e203bf937507d22b7eb5301211d",
+      "arquivo": "pacotes/ci-85.csv.gz",
+      "tamanho": 304538,
+      "sha256": "89ff8597bea3a8546679ce80f3136a8463a8754b3cc0cd8336416120b9a0e6b0",
       "componentes": 1040
     },
     {
@@ -50,12 +50,12 @@
       "id": "passivo",
       "nome": "Componentes passivos",
       "tipo": "componentes",
-      "versao": 44,
+      "versao": 45,
       "data": "2027-01-01",
-      "arquivo": "pacotes/passivo-44.csv.gz",
-      "tamanho": 290998,
-      "sha256": "8f212a2e20efa1decdc9de86cca33dd0a70dcce97a83a5ba056ab17df237cb5e",
-      "componentes": 3005,
+      "arquivo": "pacotes/passivo-45.csv.gz",
+      "tamanho": 291367,
+      "sha256": "1b7f31971cafaa2c2aea98a96d3757ef07cbe393682289696e0295a90b2f1d24",
+      "componentes": 3006,
       "removidos": [
         {
           "codigo": "RTO020FR5000",
@@ -156,12 +156,12 @@
       "id": "situacao_comercial",
       "nome": "Situação comercial de todos os componentes",
       "tipo": "situacao_comercial",
-      "versao": 192,
-      "data": "2026-12-31",
-      "arquivo": "pacotes/situacao_comercial-192.csv.gz",
-      "tamanho": 47763,
-      "sha256": "e448cbe224acf09aaf10cb70deba5c1bc2e3a5714696f84bd16f995de654676b",
-      "componentes": 13111
+      "versao": 193,
+      "data": "2027-01-01",
+      "arquivo": "pacotes/situacao_comercial-193.csv.gz",
+      "tamanho": 47766,
+      "sha256": "31eb29f1b951e868cb39ca05a82061a8f1a0d443f7934f33f4dc64885d9f3914",
+      "componentes": 13112
     }
   ]
 }
