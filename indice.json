@@ -145,11 +145,11 @@
       "id": "tiristor",
       "nome": "TRIAC, SCR, IGBT e DIAC",
       "tipo": "componentes",
-      "versao": 23,
-      "data": "2026-12-31",
-      "arquivo": "pacotes/tiristor-23.csv.gz",
-      "tamanho": 170092,
-      "sha256": "1991d68ee176b1df0e9b79e96c152fb44c675336635a6e62c87ea39554ca100e",
+      "versao": 24,
+      "data": "2027-01-01",
+      "arquivo": "pacotes/tiristor-24.csv.gz",
+      "tamanho": 241320,
+      "sha256": "98d87c6eef9071ff061d62d1e189f5573e4d9a698a69b8d37a6ea5f8cc227176",
       "componentes": 575
     },
     {
